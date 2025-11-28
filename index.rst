@@ -15,3 +15,15 @@ documentation for details.
    :maxdepth: 2
    :caption: Contents:
 
+
+.. automodule:: player.player
+   :members:
+
+.. automodule:: team.team
+   :members:
+
+.. automodule:: league.league
+   :members:
+
+.. automodule:: sports_app.sports_app
+   :members:

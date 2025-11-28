@@ -1,1 +1,3 @@
-Update this license file with licensing details.
+This license explains what users can do with software. It helps protect users and developers.
+
+Student Name: Mark Batac

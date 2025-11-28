@@ -1,1 +1,4 @@
-Update this before file with details user should know before installing.
+Welcome to Sports Application Installer
+
+This program is made to show how to use python  ,packages, documentation, and how to create 
+an installer.

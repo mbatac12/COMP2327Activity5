@@ -1,1 +1,5 @@
-Update this after file with details user should know after installing.
+Thanks for installing
+
+You can now open the app from Start Menu and if you find errors please reinstall the application
+
+Student Name: Mark Batac
